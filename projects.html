@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects - AMMS Construction</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    padding-top: 80px;
+}
+
+/* Section */
+.section {
+    padding: 60px 0;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.navbar-brand img {
+    height: 40px;
+}
+
+.navbar .nav-link.active {
+    font-weight: bold;
+    color: #ffc107 !important;
+    border-bottom: 2px solid #ffc107;
+}
+
+/* Hero */
+.project-hero {
+    padding: 100px 20px;
+    text-align: center;
+    background: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
+    url("https://images.unsplash.com/photo-1504307651254-35680f356dfd") center/cover no-repeat;
+}
+
+.project-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.project-meta span {
+    display: block;
+    font-size: 15px;
+}
+
+/* Images */
+.project-img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.project-img:hover {
+    transform: scale(1.05) translateY(-5px);
+}
+
+/* Footer */
+.footer {
+    background: #111;
+    color: white;
+    padding: 30px;
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+
+    body {
+        padding-top: 70px;
+    }
+
+    .section {
+        padding: 35px 0;
+    }
+
+    .project-hero {
+        padding: 60px 15px;
+    }
+
+    .project-title {
+        font-size: 20px;
+    }
+
+    .project-meta span {
+        font-size: 14px;
+    }
+
+    .project-img {
+        height: 150px;
+    }
+
+    .navbar .nav-link {
+        padding: 10px 0;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+<div class="container">
+
+<a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+<img src="logo.jpg"> AMMS Construction
+</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navMenu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+<li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+<li class="nav-item"><a class="nav-link active" href="projects.html">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+</ul>
+</div>
+
+</div>
+</nav>
+
+<!-- HERO -->
+
+<section class="project-hero">
+<div class="container">
+<h1 class="fw-bold">Our Projects</h1>
+<p>Delivering Quality Construction Across Multiple Sectors</p>
+</div>
+</section>
+
+<div class="container section">
+
+<!-- PROJECT 1 -->
+
+<div class="mb-5">
+<h2 class="project-title">Dental Clinic</h2>
+<div class="project-meta mb-3">
+<span><strong>Architect:</strong> Zavia Architecture</span>
+<span><strong>Client:</strong> Dental Clinic</span>
+</div>
+<div class="row g-3">
+<div class="col-md-3 col-6"><img src="d1.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="d2.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="d3.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="d4.jpg" class="project-img"></div>
+</div>
+</div>
+
+<!-- PROJECT 2 -->
+
+<div class="mb-5">
+<h2 class="project-title">Tabba Kidney Institute</h2>
+<div class="project-meta mb-3">
+<span><strong>Architect:</strong> Zavia Architecture</span>
+<span><strong>Location:</strong> Nazimabad, Karachi</span>
+<span><strong>Area:</strong> 35,000 Sft</span>
+</div>
+<div class="row g-3">
+<div class="col-md-3 col-6"><img src="k1.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="k2.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="k3.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="k4.jpg" class="project-img"></div>
+</div>
+</div>
+
+<!-- PROJECT 3 -->
+
+<div class="mb-5">
+<h2 class="project-title">Meezan Bank Head Office</h2>
+<div class="project-meta mb-3">
+<span><strong>Architect:</strong> Arshad Shahid Abdullah Pvt Ltd</span>
+<span><strong>Location:</strong> SITE Area, Karachi</span>
+<span><strong>Area:</strong> 250,000 Sft</span>
+</div>
+<div class="row g-3">
+<div class="col-md-3 col-6"><img src="mb1.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="mb2.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="mb3.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="mb4.jpg" class="project-img"></div>
+</div>
+</div>
+
+<!-- PROJECT 4 -->
+
+<div class="mb-5">
+<h2 class="project-title">Tabba Heart Institute</h2>
+<div class="project-meta mb-3">
+<span><strong>Architect:</strong> Arshad Shahid Abdullah Pvt Ltd</span>
+<span><strong>Location:</strong> Azizabad, Karachi</span>
+<span><strong>Area:</strong> 150,000 Sft</span>
+</div>
+<div class="row g-3">
+<div class="col-md-3 col-6"><img src="h1.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="h2.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="h3.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="h4.jpg" class="project-img"></div>
+</div>
+</div>
+
+<!-- PROJECT 5 -->
+
+<div class="mb-5">
+<h2 class="project-title">Atlas Honda Institute</h2>
+<div class="project-meta mb-3">
+<span><strong>Architect:</strong> Hafiz Sher Ali Architects</span>
+<span><strong>Location:</strong> SITE Area, Karachi</span>
+</div>
+<div class="row g-3">
+<div class="col-md-3 col-6"><img src="a1.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="a2.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="a3.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="a4.jpg" class="project-img"></div>
+</div>
+</div>
+
+<!-- PROJECT 6 -->
+
+<div class="mb-5">
+<h2 class="project-title">Khursheed Khan Associate</h2>
+<div class="project-meta mb-3">
+<span><strong>Architect:</strong> Zavia Architecture</span>
+<span><strong>Client:</strong> Khursheed Khan</span>
+</div>
+<div class="row g-3">
+<div class="col-md-3 col-6"><img src="kk1.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="kk2.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="kk3.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="kk4.jpg" class="project-img"></div>
+</div>
+</div>
+
+<!-- PROJECT 7 -->
+
+<div class="mb-5">
+<h2 class="project-title">Humayun M. Siddiqui Residence</h2>
+<div class="project-meta mb-3">
+<span><strong>Architect:</strong> Zavia Architecture</span>
+<span><strong>Location:</strong> DHA Phase 8, Karachi</span>
+<span><strong>Area:</strong> 4,200 Sft</span>
+</div>
+<div class="row g-3">
+<div class="col-md-3 col-6"><img src="s1.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="s2.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="s3.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="s4.jpg" class="project-img"></div>
+</div>
+</div>
+
+<!-- PROJECT 8 -->
+
+<div class="mb-5">
+<h2 class="project-title">Bait Ul Sukoon Cancer Hospital</h2>
+<div class="project-meta mb-3">
+<span><strong>Architect:</strong> Yousuf Associates</span>
+<span><strong>Location:</strong> Hill Park, Karachi</span>
+</div>
+<div class="row g-3">
+<div class="col-md-3 col-6"><img src="b1.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="b2.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="b3.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="b4.jpg" class="project-img"></div>
+</div>
+</div>
+
+<!-- PROJECT 9 -->
+
+<div class="mb-5">
+<h2 class="project-title">Muzaffar Ali Khan Residence</h2>
+<div class="project-meta mb-3">
+<span><strong>Architect:</strong> Bilgrami Architects</span>
+<span><strong>Client:</strong> Muzaffar Ali Khan</span>
+<span><strong>Area:</strong> 500 Syd</span>
+</div>
+<div class="row g-3">
+<div class="col-md-3 col-6"><img src="m1.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="m2.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="m3.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="m4.jpg" class="project-img"></div>
+</div>
+</div>
+
+<!-- PROJECT 10 -->
+
+<div class="mb-5">
+<h2 class="project-title">Fatima Shehzad Residency</h2>
+<div class="project-meta mb-3">
+<span><strong>Architect:</strong> Zavia Architecture</span>
+<span><strong>Location:</strong> DHA, Karachi</span>
+<span><strong>Client:</strong> Miss Fatima Shehzad</span>
+</div>
+<div class="row g-3">
+<div class="col-md-3 col-6"><img src="f1.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="f2.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="f3.jpg" class="project-img"></div>
+<div class="col-md-3 col-6"><img src="f4.jpg" class="project-img"></div>
+</div>
+</div>
+
+</div>
+
+<footer class="footer text-center">
+<p>AMMS Construction</p>
+<p>Professional Construction Solutions</p>
+<p>Karachi, Pakistan</p>
+<p>© 2026 AMMS Construction. All rights reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
